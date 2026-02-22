@@ -1,0 +1,28 @@
+---
+title: Nintendo Wii Nunchuk Joystick
+
+select:
+  properties:
+    compatible:
+      contains:
+        enum:
+          - nintendo,nunchuk
+
+maintainers:
+  - bootlin@bootlin.com
+
+properties:
+  compatible:
+    enum:
+      - nintendo,nunchuk
+  reg:
+    maxItems: 1
+  nintendo,alternate-init:
+    type: boolean
+    description: Black Nunchuk init sequence
+
+required:
+  - compatible
+  - reg
+
+unevaluatedProperties: false
